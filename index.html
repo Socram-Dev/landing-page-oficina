@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh" content="">
+    <meta http-equiv="refresh" content="5">
     <title>Portfólio | Portales</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -19,13 +19,20 @@
         <div class="container topo-conteudo">
             <a class="logo" href="/">Marcos Portales
                 <p>PORTFÓLIO</p>
+            </a>
 
-                <nav class="menu-links" aria-label="Menu Principal">
-                    <a href="#sobre">Sobre</a>
-                    <a href="#servicos">Serviços</a>
-                    <a href="#projetos">Projetos</a>
-                    <a href="#contato">Contato</a>
-                </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="menu-links" id="menuLinks" aria-label="Menu Principal">
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </nav>
         </div>
     </header>
 
@@ -69,7 +76,7 @@
                 </div>
 
                 <div class="hero-card">
-                    <img class="hero-gif" src="img/user.gif" alt="gif-mp">
+                    <img class="hero-gif" src="assets/img/user.gif" alt="gif-mp">
 
                     <h2>Marcos Portales</h2>
                     <p>Web Developer</p>
@@ -78,10 +85,10 @@
 
                         <div class="hero-logos">
 
-                            <img class="hero-icon" src="img/react.png" alt="react-logo-2">
-                            <img class="hero-icon" src="img/html.png" alt="html-logo-2">
-                            <img class="hero-icon" src="img/css.png" alt="css-logo-2">
-                            <img class="hero-icon" src="img/c-sharp.png" alt="c-sharp-logo-2" />
+                            <img class="hero-icon" src="assets/img/react.png" alt="react-logo-2">
+                            <img class="hero-icon" src="assets/img/html.png" alt="html-logo-2">
+                            <img class="hero-icon" src="assets/img/css.png" alt="css-logo-2">
+                            <img class="hero-icon" src="assets/img/c-sharp.png" alt="c-sharp-logo-2" />
 
                         </div>
 
@@ -103,13 +110,21 @@
 
                 <div>
                     <p>
-                        Meu nome é Marcos Portales, tenho 19 anos e atualmente estou cursando Engenharia de Software, com foco no desenvolvimento Front-End.
-                    <p> 
-                       O Front-End é a área responsável por criar a interface e a experiência visual de sites e aplicações web, permitindo que os usuários interajam com o sistema de forma intuitiva e eficiente.
+                        Meu nome é Marcos Portales, tenho 19 anos e atualmente estou cursando Engenharia de Software,
+                        com foco no desenvolvimento Front-End.
                     <p>
-                        De forma simplificada, enquanto o Back-End é responsável pelo processamento de dados, regras de negócio e integrações do sistema, o Front-End concentra-se na apresentação dessas informações por meio de elementos visuais, componentes interativos e experiências digitais que agregam valor ao produto final.
+                        O Front-End é a área responsável por criar a interface e a experiência visual de sites e
+                        aplicações web, permitindo que os usuários interajam com o sistema de forma intuitiva e
+                        eficiente.
                     <p>
-                        Como profissional em formação, busco desenvolver interfaces modernas, performáticas e centradas no usuário, aplicando boas práticas de desenvolvimento, design responsivo e padrões de mercado para criar experiências digitais eficientes e inovadoras.
+                        De forma simplificada, enquanto o Back-End é responsável pelo processamento de dados, regras de
+                        negócio e integrações do sistema, o Front-End concentra-se na apresentação dessas informações
+                        por meio de elementos visuais, componentes interativos e experiências digitais que agregam valor
+                        ao produto final.
+                    <p>
+                        Como profissional em formação, busco desenvolver interfaces modernas, performáticas e centradas
+                        no usuário, aplicando boas práticas de desenvolvimento, design responsivo e padrões de mercado
+                        para criar experiências digitais eficientes e inovadoras.
                     </p>
                     </p>
                     </p>
@@ -166,7 +181,7 @@
                 <div class="projetos-cards">
 
                     <article class="projeto-card">
-                        <img class="projeto-imagem" src="img/e-commerce.gif" alt="">
+                        <img class="projeto-imagem" src="assets/img/e-commerce.gif" alt="">
 
                         <h3>Site e-commerce</h3>
 
@@ -174,19 +189,21 @@
                     </article>
 
                     <article class="projeto-card">
-                        <img class="projeto-imagem" src="img/landing-page.gif" alt="">
+                        <img class="projeto-imagem" src="assets/img/landing-page.gif" alt="">
 
                         <h3>Landing Page Profissional</h3>
 
-                        <p>Página única otimizada para destacar as habilidades, serviços e autoridade de um profissional no mercado.</p>
+                        <p>Página única otimizada para destacar as habilidades, serviços e autoridade de um profissional
+                            no mercado.</p>
                     </article>
 
                     <article class="projeto-card">
-                        <img class="projeto-imagem" src="img/sites-responsivos.gif" alt="">
+                        <img class="projeto-imagem" src="assets/img/sites-responsivos.gif" alt="">
 
                         <h3>Sites Responsivos</h3>
 
-                        <p>Interfaces que se adaptam perfeitamente a qualquer tamanho de tela, garantindo uma navegação fluida.</p>
+                        <p>Interfaces que se adaptam perfeitamente a qualquer tamanho de tela, garantindo uma navegação
+                            fluida.</p>
                     </article>
 
                 </div>
@@ -218,8 +235,8 @@
         </section>
 
     </main>
-
-
+    
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>

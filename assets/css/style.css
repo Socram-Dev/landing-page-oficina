@@ -31,24 +31,25 @@ body {
     justify-content: center;
     align-items: center;
     position: fixed;
-    width: 900px;
-    height: 6%;
-    margin: 2% auto;
-    left: 270px;
+    top: 2%;
+    left: 0;
     right: 0;
-    transform: translate(-15%, -50%);
+    width: min(900px, 92%);
+    margin: 0 auto;
     background: rgba(9, 0, 0, 0.16);
     border-radius: 16px;
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(7.3px);
     -webkit-backdrop-filter: blur(7.3px);
-    z-index: 1;
+    z-index: 1000;
 }
 
 .topo-conteudo {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
+    padding: 10px 20px;
 }
 
 .logo {
@@ -56,7 +57,6 @@ body {
     font-size: 20px;
     text-decoration: none;
     font-weight: bold;
-    margin-right: 160px;
 
     p {
         font-size: 11px;
@@ -75,6 +75,39 @@ body {
     &:hover {
         color: rgb(48, 2, 255);
     }
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 1001;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 26px;
+    height: 2px;
+    background-color: #1f1f1f;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.menu-toggle.ativo span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.ativo span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.ativo span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
 }
 
 /* HERO */
@@ -513,5 +546,158 @@ ul {
     &:hover {
         background-color: #000;
         transform: translateY(-3px);
+    }
+}
+
+/* ============================= */
+/* RESPONSIVO - TABLET (≤900px)  */
+/* ============================= */
+
+@media (max-width: 900px) {
+
+    .hero-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-texto {
+        max-width: 100%;
+    }
+
+    .hero-botoes {
+        justify-content: center;
+    }
+
+    .servicos-cards,
+    .projetos-cards {
+        flex-direction: column;
+    }
+
+    .contato-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contato-card {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+/* ============================= */
+/* RESPONSIVO - MOBILE (≤768px)  */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    .topo {
+        top: 12px;
+        width: 92%;
+        border-radius: 14px;
+    }
+
+    .topo-conteudo {
+        padding: 10px 16px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .menu-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0;
+        right: 0;
+        background: rgba(233, 227, 216, 0.97);
+        backdrop-filter: blur(10px);
+        border-radius: 14px;
+        padding: 16px 0;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+
+        max-height: 0;
+        overflow: hidden;
+        padding-top: 0;
+        padding-bottom: 0;
+        transition: max-height 0.3s ease, padding 0.3s ease;
+    }
+
+    .menu-links.aberto {
+        max-height: 300px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .menu-links a {
+        margin-left: 0;
+        color: #1f1f1f;
+    }
+
+    .hero {
+        padding: 130px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-tag {
+        font-size: 13px;
+    }
+
+    ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto;
+    }
+
+    .sobre h2,
+    .servicos h2,
+    .projetos h2 {
+        font-size: 26px;
+    }
+
+    .contato h2 {
+        font-size: 28px;
+    }
+}
+
+/* ============================= */
+/* RESPONSIVO - CELULAR PEQUENO  */
+/* ============================= */
+
+@media (max-width: 420px) {
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .container {
+        padding: 0 16px;
+    }
+
+    .hero-botoes {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-botao {
+        text-align: center;
+        width: 100%;
     }
 }
