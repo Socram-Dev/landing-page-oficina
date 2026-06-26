@@ -84,6 +84,7 @@ body {
     gap: 5px;
     background: none;
     border: none;
+    
     cursor: pointer;
     padding: 8px;
     z-index: 1001;
@@ -91,11 +92,11 @@ body {
 
 .menu-toggle span {
     display: block;
-    width: 26px;
+    width: 20px;
     height: 2px;
     background-color: #1f1f1f;
     border-radius: 2px;
-    transition: 0.3s;
+    transition: 0.4s;
 }
 
 .menu-toggle.ativo span:nth-child(1) {
@@ -103,7 +104,8 @@ body {
 }
 
 .menu-toggle.ativo span:nth-child(2) {
-    opacity: 0;
+    transform: translateX(-25px);
+    opacity: 0%;
 }
 
 .menu-toggle.ativo span:nth-child(3) {
@@ -549,9 +551,7 @@ ul {
     }
 }
 
-/* ============================= */
-/* RESPONSIVO - TABLET (≤900px)  */
-/* ============================= */
+/* RESPONSIVO TABLET */
 
 @media (max-width: 900px) {
 
@@ -561,7 +561,7 @@ ul {
     }
 
     .hero-texto {
-        max-width: 100%;
+        max-width: 0 auto;
     }
 
     .hero-botoes {
@@ -579,20 +579,18 @@ ul {
     }
 
     .contato-card {
-        width: 100%;
+        width: 0 auto;
         min-width: 0;
     }
 }
 
-/* ============================= */
-/* RESPONSIVO - MOBILE (≤768px)  */
-/* ============================= */
+/* RESPONSIVO CELULAR */
 
 @media (max-width: 768px) {
 
     .topo {
-        top: 12px;
-        width: 92%;
+        top: 0 auto;
+        width: 0 auto;
         border-radius: 14px;
     }
 
@@ -608,7 +606,7 @@ ul {
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 10px;
+        gap: 16px;
 
         position: absolute;
         top: calc(100% + 10px);
@@ -618,7 +616,7 @@ ul {
         backdrop-filter: blur(10px);
         border-radius: 14px;
         padding: 16px 0;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        box-shadow: 0 8px 24px rgb(136, 122, 122);
 
         max-height: 0;
         overflow: hidden;
@@ -628,9 +626,9 @@ ul {
     }
 
     .menu-links.aberto {
-        max-height: 300px;
-        padding-top: 16px;
-        padding-bottom: 16px;
+        max-height: 500px;
+        padding-top: 18px;
+        padding-bottom: 18px;
     }
 
     .menu-links a {
@@ -639,7 +637,7 @@ ul {
     }
 
     .hero {
-        padding: 130px 0 60px;
+        padding: 0 auto;
     }
 
     .hero h1 {
@@ -661,7 +659,7 @@ ul {
     }
 
     .hero-card {
-        width: 100%;
+        width: 0 auto;
         max-width: 360px;
         margin: 0 auto;
     }
@@ -677,9 +675,7 @@ ul {
     }
 }
 
-/* ============================= */
 /* RESPONSIVO - CELULAR PEQUENO  */
-/* ============================= */
 
 @media (max-width: 420px) {
 
